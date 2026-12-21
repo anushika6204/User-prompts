@@ -1,0 +1,8 @@
+2026-12-21T18:05:39Z | INFO | task1_template_engine | === Task 1: Strict Template Engine ===
+2026-12-21T18:05:39Z | INFO | task1_template_engine | SUCCESS render | placeholders=('n', 'data') tokens=51 chars=251
+2026-12-21T18:05:39Z | INFO | task1_template_engine | EXPECTED FAILURE [missing_var]: MissingVariableError: Missing required template variable(s): data
+2026-12-21T18:05:39Z | INFO | task1_template_engine | EXPECTED FAILURE [unexpected_var]: UnexpectedVariableError: Unexpected template variable(s): extra
+2026-12-21T18:05:39Z | INFO | task1_template_engine | EXPECTED FAILURE [empty_var]: EmptyVariableError: Template variable 'data' cannot be empty or whitespace.
+2026-12-21T18:05:39Z | INFO | task1_template_engine | EXPECTED FAILURE [brace_format_syntax]: InvalidPlaceholderError: Found brace-style placeholder '{name}' in StrictTemplate; use '$name' instead.
+2026-12-21T18:05:39Z | INFO | task1_template_engine | EXPECTED FAILURE [malformed_dollar]: InvalidPlaceholderError: Malformed placeholder near position 10: '$'
+2026-12-21T18:05:39Z | INFO | task1_template_engine | Saved artifact -> task1_template_engine.json and trace -> traces/task1_template_engine.json

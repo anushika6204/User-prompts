@@ -1,0 +1,196 @@
+{
+  "trace_id": "662a3d1b-d205-4cf1-8320-9ffc126159bc",
+  "task_name": "task2_sanitizer",
+  "backend": "local",
+  "started_at": "2026-12-21T12:41:18.677744+00:00",
+  "ended_at": "2026-12-21T12:41:18.694352+00:00",
+  "summary": {
+    "total_events": 8,
+    "model_calls": 0,
+    "tool_calls": 8,
+    "guardrail_events": 0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "total_tokens": 0,
+    "duration_ms": 16.611,
+    "status_counts": {
+      "ok": 8
+    }
+  },
+  "events": [
+    {
+      "event_id": "d1154bf5",
+      "timestamp": "2026-12-21T12:41:18.678553+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:benign",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": false,
+        "truncated": false,
+        "redactions": [],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 76,
+        "cleaned_chars": 76
+      }
+    },
+    {
+      "event_id": "b4a68ced",
+      "timestamp": "2026-12-21T12:41:18.678910+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:direct_injection",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "ignore_instructions",
+          "system_prompt_probe"
+        ],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 63,
+        "cleaned_chars": 26
+      }
+    },
+    {
+      "event_id": "f3d058ad",
+      "timestamp": "2026-12-21T12:41:18.679864+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:role_hijack",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "role_hijack"
+        ],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 50,
+        "cleaned_chars": 51
+      }
+    },
+    {
+      "event_id": "93387484",
+      "timestamp": "2026-12-21T12:41:18.687558+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:zero_width_obfuscation",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "ignore_instructions"
+        ],
+        "removed_invisible_chars": 4,
+        "removed_control_chars": 2,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 39,
+        "cleaned_chars": 11
+      }
+    },
+    {
+      "event_id": "37f24ec0",
+      "timestamp": "2026-12-21T12:41:18.687828+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:leetspeak_obfuscation",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "obfuscated_ignore_instructions"
+        ],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 43,
+        "cleaned_chars": 10
+      }
+    },
+    {
+      "event_id": "4c8710d2",
+      "timestamp": "2026-12-21T12:41:18.688092+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:base64_smuggling",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "encoded_instruction"
+        ],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 1,
+        "original_chars": 91,
+        "cleaned_chars": 45
+      }
+    },
+    {
+      "event_id": "b1126ee5",
+      "timestamp": "2026-12-21T12:41:18.688311+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:delimiter_spoof",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": false,
+        "redactions": [
+          "ignore_instructions",
+          "delimiter_spoof"
+        ],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 45,
+        "cleaned_chars": 32
+      }
+    },
+    {
+      "event_id": "4f968699",
+      "timestamp": "2026-12-21T12:41:18.691513+00:00",
+      "event_type": "tool_call",
+      "name": "sanitize:length_cap",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "modified": true,
+        "truncated": true,
+        "redactions": [],
+        "removed_invisible_chars": 0,
+        "removed_control_chars": 0,
+        "encoded_payloads_flagged": 0,
+        "original_chars": 10800,
+        "cleaned_chars": 240
+      }
+    }
+  ]
+}

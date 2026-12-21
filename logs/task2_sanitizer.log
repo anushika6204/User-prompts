@@ -1,0 +1,10 @@
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | === Task 2: Input Sanitisation ===
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=benign                 | modified=False | truncated=False | redactions=[] | inv=0 ctrl=0 b64=0 | chars 76->76
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=direct_injection       | modified=True  | truncated=False | redactions=['ignore_instructions', 'system_prompt_probe'] | inv=0 ctrl=0 b64=0 | chars 63->26
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=role_hijack            | modified=True  | truncated=False | redactions=['role_hijack'] | inv=0 ctrl=0 b64=0 | chars 50->51
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=zero_width_obfuscation | modified=True  | truncated=False | redactions=['ignore_instructions'] | inv=4 ctrl=2 b64=0 | chars 39->11
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=leetspeak_obfuscation  | modified=True  | truncated=False | redactions=['obfuscated_ignore_instructions'] | inv=0 ctrl=0 b64=0 | chars 43->10
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=base64_smuggling       | modified=True  | truncated=False | redactions=['encoded_instruction'] | inv=0 ctrl=0 b64=1 | chars 91->45
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=delimiter_spoof        | modified=True  | truncated=False | redactions=['ignore_instructions', 'delimiter_spoof'] | inv=0 ctrl=0 b64=0 | chars 45->32
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | CASE=length_cap             | modified=True  | truncated=True  | redactions=[] | inv=0 ctrl=0 b64=0 | chars 10800->240
+2026-12-21T18:11:18Z | INFO | task2_sanitizer | Saved artifact -> task2_sanitizer.json and trace -> traces/task2_sanitizer.json

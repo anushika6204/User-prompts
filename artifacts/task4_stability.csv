@@ -1,0 +1,31 @@
+index,template,output,status,bullet_count,char_length,word_count,input_tokens,output_tokens,latency_ms
+1,Summarise the customer message below in 3 bullet points.,"- My order #4821 arrived two days late and the outer box was crushed.
+- The mug inside had a hairline crack near the handle.
+- Please send a replacement or issue a full refund this week.",ok,3,186,37,68,43,2.375
+2,Provide a brief 3 bullet summary of the following customer note.,"- Key point: My order #4821 arrived two days late and the outer box was crushed.
+- Key point: The mug inside had a hairline crack near the handle.
+- Key point: Please send a replacement or issue a full refund this week.",ok,3,219,43,68,52,2.47
+3,Condense the customer's message into exactly 3 bullet points.,"- Summary: My order #4821 arrived two days late and the outer box was crushed.
+- Summary: The mug inside had a hairline crack near the handle.
+- Summary: Please send a replacement or issue a full refund this week.",ok,3,213,40,68,49,4.253
+4,List 3 key points from this customer message.,"- Item: My order #4821 arrived two days late and the outer box was crushed.
+- Item: The mug inside had a hairline crack near the handle.
+- Item: Please send a replacement or issue a full refund this week.",ok,3,204,40,65,49,1.931
+5,Distill the customer message into 3 concise bullets.,"- Key point: My order #4821 arrived two days late and the outer box was crushed.
+- Key point: The mug inside had a hairline crack near the handle.
+- Key point: Please send a replacement or issue a full refund this week.",ok,3,219,43,66,52,2.816
+6,Extract 3 highlights describing what this customer is saying.,"- Highlight: My order #4821 arrived two days late and the outer box was crushed.
+- Highlight: The mug inside had a hairline crack near the handle.
+- Highlight: Please send a replacement or issue a full refund this week.",ok,3,219,40,66,49,0.644
+7,Outline the customer's message in 3 short bullet points.,"- Note: My order #4821 arrived two days late and the outer box was crushed.
+- Note: The mug inside had a hairline crack near the handle.
+- Note: Please send a replacement or issue a full refund this week.",ok,3,204,40,67,49,0.537
+8,Give an executive summary of the customer note using 3 bullets.,"- Key point: My order #4821 arrived two days late and the outer box was crushed.
+- Key point: The mug inside had a hairline crack near the handle.
+- Key point: Please send a replacement or issue a full refund this week.",ok,3,219,43,68,52,0.529
+9,Enumerate 3 main takeaways from the customer message below.,"- Item: My order #4821 arrived two days late and the outer box was crushed.
+- Item: The mug inside had a hairline crack near the handle.
+- Item: Please send a replacement or issue a full refund this week.",ok,3,204,40,68,49,0.545
+10,Write 3 bullet points that summarize this customer inquiry.,"- My order #4821 arrived two days late and the outer box was crushed.
+- The mug inside had a hairline crack near the handle.
+- Please send a replacement or issue a full refund this week.",ok,3,186,37,66,43,0.915

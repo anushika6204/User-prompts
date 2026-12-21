@@ -1,0 +1,109 @@
+{
+  "trace_id": "f1e9a8d7-93c0-46cb-9c2f-4f8c017c9ae7",
+  "task_name": "task1_template_engine",
+  "backend": "local",
+  "started_at": "2026-12-21T12:35:39.991588+00:00",
+  "ended_at": "2026-12-21T12:35:39.996226+00:00",
+  "summary": {
+    "total_events": 6,
+    "model_calls": 0,
+    "tool_calls": 0,
+    "guardrail_events": 0,
+    "total_input_tokens": 51,
+    "total_output_tokens": 0,
+    "total_tokens": 51,
+    "duration_ms": 4.639,
+    "status_counts": {
+      "ok": 1,
+      "blocked": 5
+    }
+  },
+  "events": [
+    {
+      "event_id": "d8ad7460",
+      "timestamp": "2026-12-21T12:35:39.993248+00:00",
+      "event_type": "result",
+      "name": "render_success",
+      "status": "ok",
+      "latency_ms": 0.0,
+      "input_tokens": 51,
+      "output_tokens": 0,
+      "metadata": {
+        "placeholders": [
+          "n",
+          "data"
+        ]
+      }
+    },
+    {
+      "event_id": "d6a289e6",
+      "timestamp": "2026-12-21T12:35:39.993648+00:00",
+      "event_type": "result",
+      "name": "missing_var",
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "error": "MissingVariableError",
+        "message": "Missing required template variable(s): data"
+      }
+    },
+    {
+      "event_id": "4db0aef8",
+      "timestamp": "2026-12-21T12:35:39.994075+00:00",
+      "event_type": "result",
+      "name": "unexpected_var",
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "error": "UnexpectedVariableError",
+        "message": "Unexpected template variable(s): extra"
+      }
+    },
+    {
+      "event_id": "0463e358",
+      "timestamp": "2026-12-21T12:35:39.994253+00:00",
+      "event_type": "result",
+      "name": "empty_var",
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "error": "EmptyVariableError",
+        "message": "Template variable 'data' cannot be empty or whitespace."
+      }
+    },
+    {
+      "event_id": "550f0789",
+      "timestamp": "2026-12-21T12:35:39.994380+00:00",
+      "event_type": "result",
+      "name": "brace_format_syntax",
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "error": "InvalidPlaceholderError",
+        "message": "Found brace-style placeholder '{name}' in StrictTemplate; use '$name' instead."
+      }
+    },
+    {
+      "event_id": "4d9387c5",
+      "timestamp": "2026-12-21T12:35:39.994497+00:00",
+      "event_type": "result",
+      "name": "malformed_dollar",
+      "status": "blocked",
+      "latency_ms": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "metadata": {
+        "error": "InvalidPlaceholderError",
+        "message": "Malformed placeholder near position 10: '$'"
+      }
+    }
+  ]
+}

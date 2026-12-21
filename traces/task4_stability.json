@@ -1,0 +1,192 @@
+{
+  "trace_id": "5869d486-98fc-494a-8ee9-1a23767f4bd4",
+  "task_name": "task4_stability",
+  "backend": "local",
+  "started_at": "2026-12-21T12:41:34.653175+00:00",
+  "ended_at": "2026-12-21T12:41:34.697068+00:00",
+  "summary": {
+    "total_events": 10,
+    "model_calls": 10,
+    "tool_calls": 0,
+    "guardrail_events": 0,
+    "total_input_tokens": 670,
+    "total_output_tokens": 487,
+    "total_tokens": 1157,
+    "duration_ms": 43.903,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  "events": [
+    {
+      "event_id": "d7ee5bfb",
+      "timestamp": "2026-12-21T12:41:34.659034+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_01",
+      "status": "ok",
+      "latency_ms": 2.375,
+      "input_tokens": 68,
+      "output_tokens": 43,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "b247ce80",
+      "timestamp": "2026-12-21T12:41:34.664076+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_02",
+      "status": "ok",
+      "latency_ms": 2.47,
+      "input_tokens": 68,
+      "output_tokens": 52,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "ea30736e",
+      "timestamp": "2026-12-21T12:41:34.671359+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_03",
+      "status": "ok",
+      "latency_ms": 4.253,
+      "input_tokens": 68,
+      "output_tokens": 49,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "dc70adc0",
+      "timestamp": "2026-12-21T12:41:34.674112+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_04",
+      "status": "ok",
+      "latency_ms": 1.931,
+      "input_tokens": 65,
+      "output_tokens": 49,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "1f0761c5",
+      "timestamp": "2026-12-21T12:41:34.677593+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_05",
+      "status": "ok",
+      "latency_ms": 2.816,
+      "input_tokens": 66,
+      "output_tokens": 52,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "6f27b258",
+      "timestamp": "2026-12-21T12:41:34.679113+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_06",
+      "status": "ok",
+      "latency_ms": 0.644,
+      "input_tokens": 66,
+      "output_tokens": 49,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "fb96dab9",
+      "timestamp": "2026-12-21T12:41:34.680327+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_07",
+      "status": "ok",
+      "latency_ms": 0.537,
+      "input_tokens": 67,
+      "output_tokens": 49,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "7784759d",
+      "timestamp": "2026-12-21T12:41:34.681450+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_08",
+      "status": "ok",
+      "latency_ms": 0.529,
+      "input_tokens": 68,
+      "output_tokens": 52,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "a60dc81d",
+      "timestamp": "2026-12-21T12:41:34.682659+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_09",
+      "status": "ok",
+      "latency_ms": 0.545,
+      "input_tokens": 68,
+      "output_tokens": 49,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    },
+    {
+      "event_id": "75e3d5d0",
+      "timestamp": "2026-12-21T12:41:34.684137+00:00",
+      "event_type": "model_call",
+      "name": "stability_paraphrase_10",
+      "status": "ok",
+      "latency_ms": 0.915,
+      "input_tokens": 66,
+      "output_tokens": 43,
+      "metadata": {
+        "backend": "local",
+        "model": "deterministic-local-v1",
+        "attempts": 1,
+        "respect_delimiters": true,
+        "quarantine_reason": null
+      }
+    }
+  ]
+}

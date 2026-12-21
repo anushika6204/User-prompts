@@ -1,0 +1,12 @@
+2026-12-21T18:11:34Z | INFO | task4_stability | === Task 4: Stability Across 10 Paraphrases (backend=local) ===
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 1/15: stability_paraphrase_01
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 2/15: stability_paraphrase_02
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 3/15: stability_paraphrase_03
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 4/15: stability_paraphrase_04
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 5/15: stability_paraphrase_05
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 6/15: stability_paraphrase_06
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 7/15: stability_paraphrase_07
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 8/15: stability_paraphrase_08
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 9/15: stability_paraphrase_09
+2026-12-21T18:11:34Z | INFO | task4_stability | STEP 10/15: stability_paraphrase_10
+2026-12-21T18:11:34Z | INFO | task4_stability | Saved artifacts -> task4_stability.json/.csv and trace -> traces/task4_stability.json
