@@ -1,4 +1,4 @@
-# Safe User-Prompt Engineering Project
+# Safe User-Prompt Engineering 
 
 A Python project for safely processing untrusted customer messages with prompt templates, sanitization, nonce-tagged delimiters, model guardrails, structured tracing, and prompt-injection evaluations.
 
